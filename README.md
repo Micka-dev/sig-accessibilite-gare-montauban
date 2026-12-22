@@ -2,7 +2,7 @@
 
 Logements et équipements dans un rayon de 3 km, par tranche de 500 m.
 
-**Carte web interactive : https://micka-dev.github.io/sig-accessibilite-gare-montauban/ **
+**Carte web interactive : https://micka-dev.github.io/sig-accessibilite-gare-montauban/**
 
 > Projet d'apprentissage réalisé en décembre 2026 avec QGIS et des données ouvertes. Ce n'est pas une étude officielle de la Communauté de communes Saint-Méen Montauban.
 
@@ -70,7 +70,7 @@ Les GeoPackage ne sont pas versionnés dans ce dépôt (volume des données et c
 
 ## Reproduire l'analyse
 
-1. Récupérer les données de la BD TOPO (flux WFS de la Géoplateforme : `https://data.geopf.fr/wfs/ows`, à ajouter comme connexion dans QGIS (à ne pas ouvrir telle quelle dans un navigateur)) et les équipements OpenStreetMap, puis les ranger dans un GeoPackage en EPSG:2154 selon le catalogue.
+1. Récupérer les données de la BD TOPO (flux WFS de la Géoplateforme : `https://data.geopf.fr/wfs/ows`, à ajouter comme connexion dans QGIS, ne pas ouvrir telle quelle dans un navigateur) et les équipements OpenStreetMap, puis les ranger dans un GeoPackage en EPSG:2154 selon le catalogue.
 2. Dans QGIS : Traitement > Modeleur graphique > ouvrir `modele/analyse_accessibilite_gare.model3`.
 3. Renseigner la gare (une seule entité sélectionnée), le pas des anneaux (500 m), leur nombre (6), les bâtiments et les trois couches d'équipements, puis exécuter.
 
