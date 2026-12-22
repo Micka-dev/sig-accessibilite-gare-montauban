@@ -1,0 +1,1 @@
+var json_Sigedelacommunautdecommunes_7 = {"type":"FeatureCollection","name":"Sigedelacommunautdecommunes_7","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"nom":"Siège CCSMM"},"geometry":{"type":"Point","coordinates":[-2.042621,48.20583]}}]}

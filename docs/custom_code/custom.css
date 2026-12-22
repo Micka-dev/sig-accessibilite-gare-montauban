@@ -1,0 +1,11 @@
+/* qgis2web custom CSS. Loaded after the generated map styles. */
+
+@media (max-width: 480px) {
+    #bandeau-titre div:first-child {
+        font-size: 12px !important;
+    }
+
+    #bandeau-titre div:last-child {
+        font-size: 10px !important;
+    }
+}
